@@ -1,0 +1,249 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": ".yZMK8_ejbKMeZZmxLhFBJ7BALk4_4t2GOmJfhBI89c-1785039171.202951-1.0.1.1-v7HUKiTsjwgEj.lwLV4RMlD28vX_QpGoJ0tqb5tCFomiyC0SXTdYjsKMkaJrs2dGB25PGW6NwNZIVBy2nWE7aGOMZWUGVGTMDPl.Ty2.prJy05SBOaG.mnwaUmBYD1pl",
+      "domain": ".paddle.com",
+      "path": "/",
+      "expires": 1785040971.032022,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1785039171671,\"i_b\":\"iy3w/UvSLV1gDEFncFCevxcivfrKwM5wh7RMV+mqwKc\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1785039171671}",
+      "domain": "my.saleshandy.com",
+      "path": "/",
+      "expires": 1800591171,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.1619307994.1785039173",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1792815173,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "shreferer",
+      "value": "",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1816575173,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sh_ulp",
+      "value": "https://my.saleshandy.com/login",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1816575173,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ph_phc_PTMqUe5mtfed0MbMlxkxzswdBrkx5gmw4Yrqd7AYEf1_posthog",
+      "value": "%7B%22%24device_id%22%3A%22019f9ca0-2d7e-7230-a2cb-e83dcd795f34%22%2C%22distinct_id%22%3A%22019f9ca0-2d7e-7230-a2cb-e83dcd795f34%22%2C%22%24sesid%22%3A%5B1785039174462%2C%22019f9ca0-3129-7c3a-9d97-6a2208825962%22%2C1785039171880%5D%2C%22%24user_state%22%3A%22anonymous%22%7D",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1816575176,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.1219872792.1785039175",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1785125574,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_UA-69187250-8",
+      "value": "1",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1785039234,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "mp_e3cf3162ba59594dc0092174fbc217fc_mixpanel",
+      "value": "%7B%22distinct_id%22%3A%22%24device%3A696996bb-111d-4d58-854b-ee6b7fff46be%22%2C%22%24device_id%22%3A%22696996bb-111d-4d58-854b-ee6b7fff46be%22%7D",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1816575175,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "mp_253dbcc3c9cbac771923a0687bd233d4_mixpanel",
+      "value": "%7B%22distinct_id%22%3A%22%24device%3A7a2bf95a-37c9-4482-8ce0-cbca2a6fbea4%22%2C%22%24device_id%22%3A%227a2bf95a-37c9-4482-8ce0-cbca2a6fbea4%22%2C%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%2C%22__mps%22%3A%7B%7D%2C%22__mpso%22%3A%7B%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%7D%2C%22__mpus%22%3A%7B%7D%2C%22__mpa%22%3A%7B%7D%2C%22__mpu%22%3A%7B%7D%2C%22__mpr%22%3A%5B%5D%2C%22__mpap%22%3A%5B%5D%7D",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1816575175,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1785040075.339594,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1789311151.1785039175",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1819599175.543865,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_L3H9YTTZRE",
+      "value": "GS2.1.s1785039175$o1$g0$t1785039176$j59$l0$h181405933",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1819599176.13616,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_65VZV193TN",
+      "value": "GS2.1.s1785039175$o1$g0$t1785039176$j59$l0$h0",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1819599176.147014,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "4fd0f06d-2666-4e44-96bb-60d08f1470fc",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1816575176,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetsid",
+      "value": "47bcd55088a811f18c499b69762eaafa",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1785125576,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "47bcfdd088a811f18c6e0bb03da7a341",
+      "domain": ".saleshandy.com",
+      "path": "/",
+      "expires": 1818735176,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "127336EB916B62B81928214990F063C0",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1818735176.598959,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".bat.bing.com",
+      "path": "/",
+      "expires": 1785643976.59925,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://my.saleshandy.com",
+      "localStorage": [
+        {
+          "name": "i18nextLng",
+          "value": "en-US"
+        },
+        {
+          "name": "ph_phc_PTMqUe5mtfed0MbMlxkxzswdBrkx5gmw4Yrqd7AYEf1_posthog",
+          "value": "{\"$device_id\":\"019f9ca0-2d7e-7230-a2cb-e83dcd795f34\",\"distinct_id\":\"019f9ca0-2d7e-7230-a2cb-e83dcd795f34\",\"$sesid\":[1785039174462,\"019f9ca0-3129-7c3a-9d97-6a2208825962\",1785039171880],\"$user_state\":\"anonymous\",\"$initialization_time\":\"2026-07-26T04:12:54.457Z\",\"$configured_session_timeout_ms\":1800000,\"$error_tracking_suppression_rules\":[],\"$session_recording_remote_config\":{\"cache_timestamp\":1785039174934,\"enabled\":true,\"canvasFps\":null,\"canvasQuality\":null,\"consoleLogRecordingEnabled\":true,\"endpoint\":\"/s/\",\"eventTriggers\":[],\"linkedFlag\":null,\"masking\":null,\"minimumDurationMilliseconds\":null,\"networkPayloadCapture\":{\"capturePerformance\":{\"network_timing\":true,\"web_vitals\":true,\"web_vitals_allowed_metrics\":null}},\"recordCanvas\":false,\"recorderVersion\":\"v2\",\"sampleRate\":null,\"scriptConfig\":{\"script\":\"posthog-recorder\"},\"triggerMatchType\":null,\"urlBlocklist\":[{\"matching\":\"regex\",\"url\":\"^www\\\\.saleshandy\\\\.com(/(blog|people|agencies))?$\"}],\"urlTriggers\":[{\"matching\":\"regex\",\"url\":\"^https:\\\\/\\\\/my\\\\.saleshandy\\\\.com\\\\/.*$\"}],\"version\":1,\"canvasRecording\":{\"enabled\":false,\"fps\":null,\"quality\":null}},\"$autocapture_disabled_server_side\":true,\"$product_tours_enabled_server_side\":false,\"$heatmaps_enabled_server_side\":true,\"$web_vitals_enabled_server_side\":true,\"$web_vitals_allowed_metrics\":null,\"$exception_capture_enabled_server_side\":true,\"$dead_clicks_enabled_server_side\":true,\"$client_session_props\":{\"sessionId\":\"019f9ca0-3129-7c3a-9d97-6a2208825962\",\"props\":{\"r\":\"$direct\",\"u\":\"https://my.saleshandy.com/login\"}},\"$session_recording_url_trigger_activated_session\":\"019f9ca0-3129-7c3a-9d97-6a2208825962\",\"$feature_flag_errors\":[],\"$active_feature_flags\":[],\"$enabled_feature_flags\":{},\"$feature_flag_payloads\":{},\"$feature_flag_details\":{},\"$feature_flag_request_id\":\"c87f94e1-c070-4987-b60c-185dfe389eee\",\"$feature_flag_evaluated_at\":1785039176679,\"$surveys\":[{\"appearance\":{\"backgroundColor\":\"#ffffff\",\"borderColor\":\"#e5e7eb\",\"borderRadius\":\"10px\",\"boxPadding\":\"20px 24px\",\"boxShadow\":\"0 4px 12px rgba(0, 0, 0, 0.15)\",\"disabledButtonOpacity\":\"0.6\",\"displayThankYouMessage\":true,\"fontFamily\":\"inherit\",\"inputBackground\":\"#f9fafb\",\"maxWidth\":\"300px\",\"placeholder\":\"Start typing...\",\"position\":\"bottom-right\",\"ratingButtonActiveColor\":\"#1d1f27\",\"ratingButtonColor\":\"#f3f4f6\",\"shuffleQuestions\":false,\"submitButtonColor\":\"#1d1f27\",\"submitButtonTextColor\":\"#ffffff\",\"surveyPopupDelaySeconds\":5,\"tabPosition\":\"right\",\"textColor\":\"#1d1f27\",\"textSubtleColor\":\"#939393\",\"thankYouMessageDescription\":\"\",\"thankYouMessageHeader\":\"Thank you for your feedback!\",\"whiteLabel\":false,\"zIndex\":\"2147482647\"},\"base_language\":\"en\",\"conditions\":{\"events\":null,\"url\":\"/v2/leads/people/total\",\"urlMatchType\":\"icontains\"},\"current_iteration\":null,\"current_iteration_start_date\":null,\"enable_partial_responses\":true,\"end_date\":null,\"id\":\"019dfcb8-1983-0000-2841-cdaa2dd79ea1\",\"internal_targeting_flag_key\":\"survey-targeting-5d88aabbd5-custom\",\"name\":\"Lead Finder experience feedback\",\"questions\":[{\"description\":\"\",\"display\":\"number\",\"id\":\"dcae9de8-48c7-47c5-a8bc-cdf060b3dda9\",\"lowerBoundLabel\":\"Not at all likely\",\"question\":\"How likely are you to recommend Lead Finder to a colleague or friend?\",\"scale\":10,\"type\":\"rating\",\"upperBoundLabel\":\"Extremely likely\"},{\"description\":\"\",\"display\":\"emoji\",\"id\":\"43a9d0b8-88f3-4095-a195-8c260327cd17\",\"lowerBoundLabel\":\"Very poor\",\"question\":\"How would you rate the quality of leads you've found so far?\",\"scale\":5,\"type\":\"rating\",\"upperBoundLabel\":\"Excellent\"},{\"description\":\"\",\"display\":\"emoji\",\"id\":\"9d1888ab-bde2-4409-8ab8-8e37de286ba6\",\"lowerBoundLabel\":\"Very difficult\",\"question\":\"How easy was it to build your lead list (searching, filtering, revealing)?\",\"scale\":5,\"type\":\"rating\",\"upperBoundLabel\":\"Very easy\"},{\"description\":\"\",\"id\":\"3c6a1a0e-a664-41f3-8d67-d5458b32f2bc\",\"optional\":true,\"question\":\"What's one thing we could do to improve your Lead Finder experience?\",\"type\":\"open\"}],\"schedule\":\"once\",\"start_date\":\"2026-05-06T10:01:21.635000Z\",\"targeting_flag_key\":\"survey-targeting-9647aef4b8\",\"type\":\"popover\"}],\"$sess_rec_flush_size\":{\"sessionId\":\"019f9ca0-3129-7c3a-9d97-6a2208825962\",\"size\":224},\"$debug_first_full_snapshot_timestamp\":1785039174785,\"$surveys_loaded_at\":1785039176471,\"$minimal_flag_called_events\":false}"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Fri, 20 Aug 2027 04:12:56 GMT"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Mon, 27 Jul 2026 04:12:56 GMT"
+        },
+        {
+          "name": "lastCleanup",
+          "value": "1785039176284"
+        },
+        {
+          "name": "recordingStatuses",
+          "value": "[]"
+        },
+        {
+          "name": "_uetvid",
+          "value": "47bcfdd088a811f18c6e0bb03da7a341"
+        },
+        {
+          "name": "showNavigation",
+          "value": ""
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gsid_dc\":{\"value\":{\"joinId\":\"rpGfHvTnjL9RILoPGDMZzj5RaA5uMkxEwg\",\"lastJoinedTimeMs\":1785039172964},\"expires\":1785039472964},\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1785039172970},\"expires\":1792815172970}}"
+        },
+        {
+          "name": "_uetsid",
+          "value": "47bcd55088a811f18c499b69762eaafa"
+        },
+        {
+          "name": "ajs_anonymous_id",
+          "value": "\"4fd0f06d-2666-4e44-96bb-60d08f1470fc\""
+        },
+        {
+          "name": "ajs_user_id",
+          "value": "null"
+        }
+      ]
+    }
+  ]
+}
